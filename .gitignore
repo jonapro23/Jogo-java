@@ -1,0 +1,10 @@
+# Nunca subir o banco
+ src/db.properties
+
+# IntelliJ
+*.iml
+.idea/
+
+# Build
+out/
+target/
